@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito - Tienda de Ropa</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="index.html" class="logo">🛍️ Tienda de Ropa</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="carrito.html">🛒 Carrito</a></li>
+                    <li class="user-info">
+                        <span class="user-name" id="user-name">Cargando...</span>
+                        <button class="btn btn-small btn-secondary" id="logout-btn">Cerrar Sesión</button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container" style="padding: 2rem 0;">
+        <h1>Mi Carrito de Compras</h1>
+        
+        <div id="carrito-vacio" class="card text-center hidden">
+            <p>Tu carrito está vacío</p>
+            <a href="index.html" class="btn btn-primary">Ir a comprar</a>
+        </div>
+
+        <div id="carrito-container"></div>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+</html>

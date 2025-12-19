@@ -1,0 +1,16 @@
+# Docker
+db_data/
+
+# Imágenes subidas
+public/images/productos/*
+!public/images/productos/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Docuentación
+*.md
